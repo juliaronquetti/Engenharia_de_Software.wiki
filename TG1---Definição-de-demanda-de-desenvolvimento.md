@@ -10,7 +10,7 @@
    Primeiramente o cliente irá fornecer o seu orçamento máximo, após isso, ele irá informar o local que gostaria de visitar (sendo já o local escolhido 
    ou apenas o continente/região/país ou o clima que deseja estar). Além disso, também irá sinalizar a quantidade de dias que pretende viajar e o período 
    do ano. Após todas as informações fornecidas, o software retorna algumas opções de lugares, o cliente pode escolher um ou mais lugares para visualizar 
-   o roteiro completo.
+   o roteiro completo, que incluirá informações, possíveis passeios e opções de restaurantes selecionados de acordo com essas informações.
 
 # 4. Identifique os clientes, usuários e demais envolvidos/impactados com o produto
    Todas as pessoas que estão planejando viajar a curto ou longo prazo.
