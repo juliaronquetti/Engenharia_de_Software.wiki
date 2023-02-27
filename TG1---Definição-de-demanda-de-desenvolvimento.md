@@ -20,6 +20,7 @@
    montar o software com os recursos escolhidos.
 
 # 6. Descreva quais recursos a equipe dispõe para este desenvolvimento (técnicos/habilidades)
+  A equipe dispõe de 4 estudantes de ciência da computação, conhecimentos em modelagem de projetos e em linguagens de programação, computadores e equipamentos gerais necessários para execução do projeto e criação do software.
    
 # 7. Identifique os principais critérios de qualidade para o produto
   O principal critério de qualidade é o software estar montando um roteiro de acordo com o orçamento e com o local da preferência do usuário.
