@@ -1,3 +1,4 @@
+![TG1 Definicao de demanda](https://github.com/juliaronquetti/Engenharia_de_Software/blob/main/TG1_Engenharia_de_Software.png)
 # 1. O problema ou oportunidade percebida
    Percebemos a oportunidade de criar um software de viagens que organiza o roteiro da viagem de acordo com o orçamento proposto pelo usuário.
    
