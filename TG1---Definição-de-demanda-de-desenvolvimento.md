@@ -13,7 +13,7 @@
    o roteiro completo, que incluirá informações, possíveis passeios e opções de restaurantes selecionados de acordo com essas informações.
 
 # 4. Identifique os clientes, usuários e demais envolvidos/impactados com o produto
-   Todas as pessoas que estão planejando viajar a curto ou longo prazo.
+   Todas as pessoas que estão planejando viajar e encontraram dificuldades na hora de fechar o roteiro.
 
 # 5. Descreva, em linhas gerais, quais as principais etapas necessárias para construir este produto
    Primeiramente levantaremos todas as funções que nosso software terá e modelaremos como nós imaginamos que ele ficará. Após isso, começaremos a estudar 
