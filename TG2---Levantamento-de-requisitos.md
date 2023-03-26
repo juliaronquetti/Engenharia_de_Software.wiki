@@ -12,4 +12,5 @@ A lista de requisitos deve ter as seguintes colunas:
 • Risco (Para o projeto: Alto; Médio; Baixo)
 Ordene a tabela pela prioridade do requisito.
 
+
 ![TG - 2](https://github.com/juliaronquetti/Engenharia_de_Software/blob/main/TG2.png)
