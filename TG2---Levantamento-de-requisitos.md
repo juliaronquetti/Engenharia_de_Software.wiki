@@ -1,1 +1,1 @@
-[.](https://github.com/juliaronquetti/Engenharia_de_Software/blob/main/TG2.png)
+https://github.com/juliaronquetti/Engenharia_de_Software/blob/main/TG2.png
