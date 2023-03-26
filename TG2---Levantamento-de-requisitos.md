@@ -14,3 +14,5 @@ Ordene a tabela pela prioridade do requisito.
 
 
 ![TG - 2](https://github.com/juliaronquetti/Engenharia_de_Software/blob/main/TG2.png)
+
+Link planilha completa: https://docs.google.com/spreadsheets/d/1i-HFRXENW9h5qks00hgEmqhmA8YDCU1vK1UrP1qxK5g/edit?usp=sharing
